@@ -1,0 +1,2 @@
+# Enough to talk to the provided Meilisearch. Add whatever else you need.
+meilisearch==0.37.0
